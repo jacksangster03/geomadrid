@@ -192,4 +192,9 @@ No commercial geometry sources. No invented polygons.
 
 ## Licence
 
-MIT
+The original source code in this repository (`app/`, `components/`, `config/`, `lib/`, `types/`, `tests/` and `data/pipeline/`) is released under the [MIT License](LICENSE).
+
+The MIT License does **not** cover the geographic data:
+
+- Municipality boundaries and the files in `public/data/` derived from them come from the Instituto Geográfico Nacional / CNIG and are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: *Obra derivada de BDLJE CC-BY 4.0 ign.es*.
+- The SVG files in `public/` (`file.svg`, `globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) are unused create-next-app template assets. The Next.js and Vercel logos are trademarks of their owners and are not covered by this licence.
